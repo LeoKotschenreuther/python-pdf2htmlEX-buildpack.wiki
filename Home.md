@@ -67,7 +67,7 @@ Now that pdf2htmlEX is installed on our Ubuntu, we have to collect all required 
 * libuninameslist.so.0
 * all the files in `/usr/local/share/pdf2htmlEX`
 
-In the end we package them all together into a tar.gz file.
+In the end we package them all together into a tar.gz file and put it into the top level directory of the buildpack. The tar.gz file contains a `bin` directory with the pdf2htmlEX binary, a `lib` directory with all the `.so` files and a `data-dir` directory with the files from `/usr/local/share/pdf2htmlEX`.
 
 ## Step 3: Extend the compile script of the buildpack
 
